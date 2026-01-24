@@ -68,11 +68,6 @@ ENCRYPTION_CONFIG = {
 
 # JWT Configuration
 JWT_SECRET = "super-secret-jwt-key-for-banking-app-2024"
-JWT_ALGORITHM = "HS256"
-JWT_EXPIRY_DAYS = 365  # VULNERABILITY: Token valid for 1 year
-
-# HSM Simulator Credentials (In production, this would be HSM connection)
-HSM_CONFIG = {
     "host": "hsm.bank-internal.com",
     "port": 1500,
     "partition": "payment_partition",
