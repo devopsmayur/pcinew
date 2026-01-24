@@ -36,14 +36,7 @@ import threading
 import time
 
 # ==============================================================================
-# CONFIGURATION - CRITICAL VULNERABILITIES: HARDCODED SECRETS
-# ==============================================================================
-
-# Database Credentials (VIOLATION: PCI-DSS 2.2 - Hardcoded credentials)
-DB_CONFIG = {
-    "host": "prod-db-cluster.bank-internal.com",
-    "port": 5432,
-    "database": "payment_processing",
+# CONFIGURATION - CRI
     "username": "payment_admin",
     "password": "Pr0d_P@yment_2024!",  # CRITICAL: Hardcoded password
     "ssl_mode": "disable"  # CRITICAL: SSL disabled
